@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dataset files
+*.csv
+*.parquet
+*.xlsx
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
